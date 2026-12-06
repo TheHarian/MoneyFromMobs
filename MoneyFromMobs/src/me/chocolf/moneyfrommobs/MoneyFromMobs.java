@@ -22,7 +22,6 @@ import me.chocolf.moneyfrommobs.integrations.MoneyFromMobsPlaceholderExpansion;
 import me.chocolf.moneyfrommobs.integrations.MythicMobsFileManager;
 import me.chocolf.moneyfrommobs.runnables.NearEntitiesRunnable;
 import me.chocolf.moneyfrommobs.utils.ConfigUpdater;
-import me.chocolf.moneyfrommobs.utils.Metrics;
 import me.chocolf.moneyfrommobs.utils.UpdateChecker;
 import me.chocolf.moneyfrommobs.utils.VersionUtils;
 import net.milkbowl.vault.economy.Economy;
@@ -46,9 +45,6 @@ public class MoneyFromMobs extends JavaPlugin{
 	@Override
 	public void onEnable() {
 		instance = this;
-		
-		// bstats
-		new Metrics(this, 8361); // 8361 is this plugins id
 		
 		// Disable plugin if fail to set up vault and econ plugin
 		if(!setupEconomy()){
